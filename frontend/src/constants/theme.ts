@@ -1,0 +1,17 @@
+export const COLORS = {
+  sand:       "#F5F0E8",
+  sandMid:    "#EAE3D5",
+  sandDark:   "#D4C9B5",
+  bark:       "#7A5C3A",
+  ink:        "#2A2218",
+  inkSoft:    "#7A6E60",
+  sage:       "#5E9E72",
+  sageLight:  "#C8E6D0",
+  rose:       "#C46B5A",
+  roseLight:  "#F5D8D3",
+  amber:      "#C4903A",
+  amberLight: "#F5E5C0",
+  plum:       "#7A4E8A",
+  plumLight:  "#E8D5F0",
+  cream:      "#FDFAF5",
+};
